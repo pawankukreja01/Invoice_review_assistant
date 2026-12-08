@@ -1,0 +1,8 @@
+payment_id,supplier_name,payment_reference,payment_date,currency,amount_minor
+PAY-10,Ashbrook Office Supplies Ltd,INV-1010,2025-01-24,GBP,115000
+PAY-20,Fieldmere Packaging Ltd,INV-2075,2025-01-27,GBP,126500
+PAY-31,Harbourlight Facilities Ltd,INV-1042,2025-01-24,GBP,480000
+PAY-44,Harbourlight Facilities Ltd,INV-1042,2025-02-24,GBP,480000
+PAY-51,Tern & Willow Maintenance Partnership,INV-1151,2025-01-24,GBP,480000
+PAY-52,Tern & Willow Maintenance Partnership,INV-1152,2025-02-24,GBP,480000
+PAY-60,Northbank Surveying Ltd,NB-4060,2025-02-26,GBP,67325

@@ -1,0 +1,50 @@
+{
+  "purpose": "Independent fixture oracle. Use only in tests or evaluation.",
+  "cases": [
+    {
+      "name": "Exact match",
+      "payment_ids": ["PAY-10"],
+      "invoice_ids": ["INV-1010"],
+      "simulated_links": {"PAY-10": "INV-1010"},
+      "visible_evidence": "PAY-10 and INV-1010 agree on supplier, currency, amount and reference.",
+      "expected_action": "auto_match",
+      "ideal_note": "PAY-10 matches INV-1010 on the supplier, GBP 1,150.00 amount and reference. No additional check is required for this demo match."
+    },
+    {
+      "name": "Mistyped reference",
+      "payment_ids": ["PAY-20"],
+      "invoice_ids": ["INV-2057"],
+      "simulated_links": {"PAY-20": "INV-2057"},
+      "visible_evidence": "PAY-20 references INV-2075. INV-2057 shares the supplier, currency and amount, and its date precedes the payment by 18 days.",
+      "expected_action": "review_reference_in_baseline",
+      "ideal_note": "PAY-20 cites INV-2075, while the plausible invoice is INV-2057. Check the remittance advice for PAY-20 to verify the intended reference."
+    },
+    {
+      "name": "Possible duplicate payment",
+      "payment_ids": ["PAY-31", "PAY-44"],
+      "invoice_ids": ["INV-1042", "INV-1088"],
+      "simulated_links": {"PAY-31": "INV-1042", "PAY-44": "INV-1088"},
+      "visible_evidence": "Both GBP 4,800.00 payments cite INV-1042. The same supplier has INV-1088 for GBP 4,800.00. The observed references support a duplicate or an incorrect reference.",
+      "expected_action": "hold_both_and_request_remittance",
+      "ideal_note": "PAY-31 and PAY-44 both reference INV-1042. The same supplier has another GBP 4,800.00 invoice, INV-1088, with no linked payment in the supplied records. Check the remittance advice for PAY-44 to establish which invoice it was intended to settle."
+    },
+    {
+      "name": "Legitimate recurring payments",
+      "payment_ids": ["PAY-51", "PAY-52"],
+      "invoice_ids": ["INV-1151", "INV-1152"],
+      "simulated_links": {"PAY-51": "INV-1151", "PAY-52": "INV-1152"},
+      "visible_evidence": "Two GBP 4,800.00 payments from one supplier cite two distinct invoices, each with an exact amount and reference match.",
+      "expected_action": "auto_match_both",
+      "ideal_note": "PAY-51 matches INV-1151 and PAY-52 matches INV-1152. The two invoices share an amount and have distinct references."
+    },
+    {
+      "name": "Unmatched payment",
+      "payment_ids": ["PAY-60"],
+      "invoice_ids": [],
+      "simulated_links": {"PAY-60": null},
+      "visible_evidence": "The supplied invoice records yield no plausible candidate for PAY-60 under the shortlist search.",
+      "expected_action": "request_invoice_or_remittance",
+      "ideal_note": "The invoice search returned no plausible candidate for PAY-60. Request the remittance advice to identify the invoice or confirm the payment's purpose."
+    }
+  ]
+}

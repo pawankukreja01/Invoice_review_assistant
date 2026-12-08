@@ -1,0 +1,7 @@
+invoice_id,supplier_name,invoice_reference,invoice_date,currency,amount_minor
+INV-1010,Ashbrook Office Supplies Ltd,INV-1010,2025-01-08,GBP,115000
+INV-2057,Fieldmere Packaging Ltd,INV-2057,2025-01-09,GBP,126500
+INV-1042,Harbourlight Facilities Ltd,INV-1042,2025-01-10,GBP,480000
+INV-1088,Harbourlight Facilities Ltd,INV-1088,2025-02-10,GBP,480000
+INV-1151,Tern & Willow Maintenance Partnership,INV-1151,2025-01-10,GBP,480000
+INV-1152,Tern & Willow Maintenance Partnership,INV-1152,2025-02-10,GBP,480000

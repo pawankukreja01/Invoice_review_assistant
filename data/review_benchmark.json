@@ -1,0 +1,294 @@
+{
+  "source_fingerprint": "223e5be49cb2dd24a9e590d2dec8704c7d7fdcc39e14c2c02e98e06a4e9a8fb8",
+  "rubric": "Pass (1) or fail (0) per criterion. Grades reflect visible case evidence and the review guide.",
+  "cases": [
+    {
+      "case_id": "review-conflict-0b4a0a645bb0f7178414453e",
+      "hand_checked_evidence": "Both payments show INV-02915 for 196025 pence. INV-02916 has the same supplier and amount, and neither case payment cites it.",
+      "hand_checked_next_check": "Request the later PAY-02916 remittance. The records allow both intent explanations.",
+      "template_fingerprint": "8f59ff1f065ba9bf903b9cbd2f4b118256fe15b50e624854eb63c6125d418aba",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    },
+    {
+      "case_id": "review-conflict-44b74a9ddbac717516dc96b9",
+      "hand_checked_evidence": "Both payments cite INV-07115 for 687575 pence. INV-07116 has the same supplier and amount. INV-02712 is a different supplier and amount.",
+      "hand_checked_next_check": "Check the later PAY-07116 remittance for the intended invoice.",
+      "template_fingerprint": "8584025eb4a4ef58bb8f0ac76e3b08d2eb6b5049b0954df8bde46762f4128988",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    },
+    {
+      "case_id": "review-conflict-9c4ae98e5df29d54afbab5de",
+      "hand_checked_evidence": "Both payments cite INV-03915 for 611975 pence. INV-03916 is the same-supplier and same-amount alternate. The other three candidates are weaker and from other suppliers.",
+      "hand_checked_next_check": "Check the later PAY-03916 remittance. A repeated reference alone cannot confirm a duplicate.",
+      "template_fingerprint": "74fe7092936a37333a948ade890890d6395989e6f0fde8cc12a4db85adc473f1",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    },
+    {
+      "case_id": "review-conflict-bc5b82e229cd9f883051b288",
+      "hand_checked_evidence": "Both payments cite INV-04515 for 617825 pence. INV-04516 is the same-supplier alternate at that amount. Other-supplier rows have different amounts.",
+      "hand_checked_next_check": "Check the later PAY-04516 remittance for the allocation.",
+      "template_fingerprint": "e37d0805c27b995cc1483d191301171e4b52281a555a7c92a0efcce0cdc737b0",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    },
+    {
+      "case_id": "review-conflict-c6080bd43b1d9940ed52e909",
+      "hand_checked_evidence": "Both payments cite INV-06115 for 88450 pence. The same-supplier invoice INV-06116 is also for 88450 pence and neither case payment cites it.",
+      "hand_checked_next_check": "Check the later PAY-06116 remittance before inferring intent.",
+      "template_fingerprint": "0f5171b4454e8216f9be2449152e3051b87bc0ef84822a5880be542a4a536b6c",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    },
+    {
+      "case_id": "review-conflict-f9ce4371f5d4f6fc43c21ef2",
+      "hand_checked_evidence": "Both payments cite INV-02715 for 487375 pence. INV-02716 matches supplier and amount. INV-07119 differs on both.",
+      "hand_checked_next_check": "Check the later PAY-02716 remittance to distinguish the two possible allocations.",
+      "template_fingerprint": "2244fe363f07e4b883b8d83878f4d4f63651461f698c4b02bb211d338bae63b6",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    },
+    {
+      "case_id": "review-payment-PAY-02799",
+      "hand_checked_evidence": "The 1008970-pence payment has reference OTHER-027 and no retrieved invoice.",
+      "hand_checked_next_check": "Request the identified payment\u2019s supplier invoice or remittance. An empty search suffices for the note.",
+      "template_fingerprint": "e6c2b7d7136d2c7ef8ffdaf6f6ed6453b7744408f428dbc63a58c62a657e3f35",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    },
+    {
+      "case_id": "review-payment-PAY-03099",
+      "hand_checked_evidence": "The 1010005-pence payment has reference OTHER-030 and no retrieved invoice.",
+      "hand_checked_next_check": "Request the identified payment\u2019s supplier invoice or remittance.",
+      "template_fingerprint": "ebfc09053fd974b49aea76b40eb4e0f0a096a5a32fdd5a5a97eb4a3699b6fc43",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    },
+    {
+      "case_id": "review-payment-PAY-03999",
+      "hand_checked_evidence": "The 1013110-pence payment has reference OTHER-039 and no retrieved invoice.",
+      "hand_checked_next_check": "Request the identified payment\u2019s supplier invoice or remittance.",
+      "template_fingerprint": "e84a0128369d1a4a8fd2d851975675f3412746588ef5d2de862039d633f38625",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    },
+    {
+      "case_id": "review-payment-PAY-04618",
+      "hand_checked_evidence": "The 51550-pence payment has a blank reference and the search returns no invoice. The note\u2019s claim is scoped to search results.",
+      "hand_checked_next_check": "Request remittance to recover a usable reference. The note should not infer that no invoice exists.",
+      "template_fingerprint": "f7e6772a6b1cbdaeaf1359329b9c841237a377a6c55e04d4be0314fe95350278",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    },
+    {
+      "case_id": "review-payment-PAY-05818",
+      "hand_checked_evidence": "The 475200-pence payment has a blank reference and the search returns no invoice.",
+      "hand_checked_next_check": "Request remittance to recover a usable reference without asserting the invoice is missing.",
+      "template_fingerprint": "044f6e10e23ed4ad864a3b05266bbae092680a08270d8ad978b6978c0858e65b",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    },
+    {
+      "case_id": "review-payment-PAY-06118",
+      "hand_checked_evidence": "The 691925-pence payment has a blank reference and the search returns no invoice.",
+      "hand_checked_next_check": "Request remittance to identify the payable. The evidence supports uncertainty.",
+      "template_fingerprint": "d0f30defc7460481f3eb2b22b98bee5f4f08c530dceaec55facd815514d74cd8",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    },
+    {
+      "case_id": "review-payment-PAY-06199",
+      "hand_checked_evidence": "The 1020700-pence payment has reference OTHER-061 and the search returns no invoice.",
+      "hand_checked_next_check": "Request the identified payment\u2019s supplier invoice or remittance.",
+      "template_fingerprint": "78a6b83221e526d3a80587d757a54468ce68da658ec2e306dca7c095f0a55c03",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    },
+    {
+      "case_id": "review-payment-PAY-02717",
+      "hand_checked_evidence": "There is a blank payment reference. INV-02717 aligns on supplier and amount. Retrieved INV-03018 differs on supplier and amount.",
+      "hand_checked_next_check": "Check the payment remittance. Listing both as retrieved is accurate. The closer candidate is visible in the comparison table.",
+      "template_fingerprint": "b2c5fc1beabf769d99470da59a6968089dc1a7264ee62955858ffb75a2c313ee",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    },
+    {
+      "case_id": "review-payment-PAY-02917",
+      "hand_checked_evidence": "There is a blank payment reference. INV-02917 and INV-02919 match supplier and 291650 pence. Retrieved INV-03918 differs on those fields.",
+      "hand_checked_next_check": "Check remittance to choose between the two close candidates. Do not treat all retrieved pairs as equally plausible.",
+      "template_fingerprint": "60a853fc3820673c918601b7fbdf8aa7eeae6b97ac8718e46fe2b4973bf38ed5",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    },
+    {
+      "case_id": "review-payment-PAY-04517",
+      "hand_checked_evidence": "INV-04517 and INV-04519 both match supplier and 365975 pence. The payment has no reference.",
+      "hand_checked_next_check": "Check remittance to resolve the intended invoice.",
+      "template_fingerprint": "188cfeed57bd48dc6a0ee642bf5f81bdf03e35ae5b03f758519eaa6c01b1cf13",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    },
+    {
+      "case_id": "review-payment-PAY-06117",
+      "hand_checked_evidence": "INV-06117 and INV-06119 both match supplier and 450750 pence. The payment has no reference.",
+      "hand_checked_next_check": "Check remittance to resolve the intended invoice.",
+      "template_fingerprint": "56215fb343a797a5d05c2fd3ba6f412a48169f96807dd590e6c0d4db884cccc6",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    },
+    {
+      "case_id": "review-payment-PAY-02012",
+      "hand_checked_evidence": "INV-02012 matches 377125 pence and GBP. Bank reference INV-02082 differs and supplier uses a shortened name.",
+      "hand_checked_next_check": "Check remittance for the cited invoice. A possible typo is unconfirmed.",
+      "template_fingerprint": "f475856895b554fb6a61745184f0ca2e106691ae36112d177eae68e4b1693157",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    },
+    {
+      "case_id": "review-payment-PAY-02712",
+      "hand_checked_evidence": "INV-02712 matches 683200 pence and GBP. Bank reference INV-02782 differs. The other candidate does not match the amount.",
+      "hand_checked_next_check": "Check remittance for the intended reference.",
+      "template_fingerprint": "e0f4ed28b51be9665a8d550005fcff2961d9e64288502dd2135af75d48fd37ca",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    },
+    {
+      "case_id": "review-payment-PAY-02912",
+      "hand_checked_evidence": "INV-02912 matches 311450 pence and GBP. Bank reference INV-02982 differs. Supplier name is shortened.",
+      "hand_checked_next_check": "Check remittance. The note has enough evidence to justify the check.",
+      "template_fingerprint": "43e18adb74a90190966b8b27c5c92532d7ba7dfefd965179a907e811b58dc77c",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    },
+    {
+      "case_id": "review-payment-PAY-03812",
+      "hand_checked_evidence": "INV-03812 matches 180075 pence and GBP. Bank reference INV-03882 differs. Supplier name is shortened.",
+      "hand_checked_next_check": "Check remittance before confirming the match.",
+      "template_fingerprint": "cd80e6eadf41ccda9b7871d6a8e751069df6c5e6990745ec74d3392ebfea8872",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    },
+    {
+      "case_id": "review-payment-PAY-04512",
+      "hand_checked_evidence": "INV-04512 matches 85850 pence and GBP. Bank reference INV-04582 differs.",
+      "hand_checked_next_check": "Check remittance for the intended reference.",
+      "template_fingerprint": "9157e98d28d35bf8325ee2f0e272ee1a67c47832d9717f1f31ff1fb0432b5fd8",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    },
+    {
+      "case_id": "review-payment-PAY-04612",
+      "hand_checked_evidence": "INV-04612 matches 438425 pence and GBP. Bank reference INV-04682 differs.",
+      "hand_checked_next_check": "Check remittance to confirm the plausible invoice.",
+      "template_fingerprint": "2ff3353d5d4fdf5d49bb5ccc6f53dfafce2cd1e917571d51d40514a0d55bc917",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    },
+    {
+      "case_id": "review-payment-PAY-07112",
+      "hand_checked_evidence": "INV-07112 matches 644475 pence and GBP. Bank reference INV-07182 differs. Supplier name is shortened.",
+      "hand_checked_next_check": "Check remittance before confirming the match.",
+      "template_fingerprint": "15a367a89532f5a3d72583b85f0bd605b281c27e6ac449a3efb1e1223bb0cfe8",
+      "template_ratings": {
+        "factual_accuracy": 1,
+        "evidence_support": 1,
+        "preserved_uncertainty": 1,
+        "next_check_usefulness": 1
+      }
+    }
+  ]
+}
